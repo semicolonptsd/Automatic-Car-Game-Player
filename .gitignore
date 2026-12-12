@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# per-machine output from runs
+learned.json
+calib.json
+calib.png
+crash.gif
+crash_log.txt
+crashes/
+gamesim.gif
