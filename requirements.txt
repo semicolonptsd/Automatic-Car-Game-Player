@@ -1,0 +1,7 @@
+numpy
+pillow
+av                                   # decodes the phone's H.264 video
+# only for the fallback --video window / --input mouse paths (macOS):
+mss
+pyobjc-framework-Quartz; sys_platform == "darwin"
+pyobjc-framework-Cocoa; sys_platform == "darwin"
